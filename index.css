@@ -1,0 +1,142 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* FULL PAGE HEIGHT FIX */
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 10pt;
+}
+
+/* REMOVE BLUE OUTLINE */
+:focus {
+    outline: none;
+}
+
+/* MAIN CONTAINER */
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* LEFT PANEL */
+.leftPanel {
+    width: 400px;
+}
+
+.leftPanel h1 {
+    font-size: 40pt;
+}
+
+.leftPanel p {
+    font-size: 16pt;
+}
+
+/* RIGHT PANEL */
+.rightPanel {
+    background: white;
+    color: black;
+    width: 350px;
+    min-height: 380px;
+    border-radius: 12px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.rightPanel h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* FORM */
+.rightPanel form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABELS */
+.caption {
+    margin-top: 10px;
+}
+
+/* INPUTS */
+.rightPanel input {
+    height: 38px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 4px;
+    padding: 6px;
+}
+
+/* FORGOT PASSWORD */
+.fpassword {
+    margin-top: 8px;
+    text-align: right;
+    font-size: 9pt;
+}
+
+.fpassword span,
+.signup span {
+    color: dodgerblue;
+    cursor: pointer;
+}
+
+.fpassword span:hover,
+.signup span:hover {
+    color: blue;
+}
+
+/* BUTTON */
+button {
+    height: 42px;
+    border: none;
+    border-radius: 6px;
+    background: dodgerblue;
+    cursor: pointer;
+    color: white;
+    margin-top: 15px;
+    font-size: 11pt;
+}
+
+button:hover {
+    background: blue;
+}
+
+/* SIGNUP */
+.signup {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 10pt;
+}
+
+/* RESPONSIVE (LATEST ADDITION) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .leftPanel {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .rightPanel {
+        width: 100%;
+        max-width: 350px;
+    }
+}
